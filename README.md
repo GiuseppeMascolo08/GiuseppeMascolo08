@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Giuseppe Mascolo! 👋
 
-<!--
-**GiuseppeMascolo08/GiuseppeMascolo08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm 18 years old and I'm currently in my final year at **ITI Renato Elia**, an Italian technical high school where I study Information Technology.
 
-Here are some ideas to get you started:
+### A little about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of school, music is one of my greatest passions. 🎸
+
+I'm a musician, and I love playing the **electric bass and guitar** in my free time.
+
+I'm always curious, enjoy discovering new things, and love learning from new experiences.
+
+Nice to meet you! 😊
