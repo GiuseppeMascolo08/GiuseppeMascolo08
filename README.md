@@ -9,5 +9,3 @@ Outside of school, music is one of my greatest passions. 🎸
 I'm a musician, and I love playing the **electric bass and guitar** in my free time.
 
 I'm always curious, enjoy discovering new things, and love learning from new experiences.
-
-Nice to meet you! 😊
